@@ -11,3 +11,6 @@ final public SPIKE Home Alarm distribution. Existing immutable tags will remain
 available. After that migration, report new component issues through the
 successor location named in the archive notice; this repository will no longer
 accept changes or support requests.
+
+That migration has happened: report issues at
+https://github.com/Durin-Dragonspire/rubise-esphome-components.

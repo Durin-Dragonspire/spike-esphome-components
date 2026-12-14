@@ -1,5 +1,18 @@
 # SPIKE ESPHome Components
 
+> **Archived.** SPIKE Home Alarm is now RUBISE Home Alarm, and this repository
+> is succeeded by
+> [rubise-esphome-components](https://github.com/Durin-Dragonspire/rubise-esphome-components).
+> New releases, starting with `fingerprint-grow-v3.0.0`, are published there.
+> The tags below stay available here, unchanged, for YAML that pins them.
+>
+> To move: let RUBISE Home Alarm regenerate the device YAML, or change the
+> source block to
+> `url: https://github.com/Durin-Dragonspire/rubise-esphome-components.git` and
+> `ref: fingerprint-grow-v3.0.0`, and rename the component's `spike_*` control
+> methods to `rubise_*` in hand-written YAML. Readers flashed with
+> `fingerprint-grow-v2.10.0` keep working without a reflash.
+
 This public repository distributes narrowly scoped ESPHome compiler components
 used by SPIKE Home Alarm. It does not contain the SPIKE integration, private
 repository history, configuration, credentials, or runtime data.
